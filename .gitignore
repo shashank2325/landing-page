@@ -13,3 +13,9 @@ __pycache__/
 env/
 venv/
 .env
+
+
+# Contact form exports - personal data, DO NOT COMMIT
+messages_export_*.csv
+
+.DS_Store

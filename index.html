@@ -1,282 +1,571 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Shashank Muthuraj - AI/ML Engineer | Portfolio</title>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-        
-        <!-- Primary SEO Tags -->
-        <meta name="title" content="Shashank Muthuraj - AI/ML Engineer | Portfolio" />
-        <meta name="description" content="Shashank Muthuraj is an AI/ML Engineer and Software Engineering Master's candidate at San Jose State University. Explore projects in deep learning, NLP, and machine learning solutions." />
-        <meta name="keywords" content="Shashank Muthuraj, AI Engineer, Machine Learning Engineer, ML Engineer, Deep Learning, NLP, Natural Language Processing, San Jose State University, Software Engineer, Data Scientist, PyTorch, Python, AI Portfolio" />
-        <meta name="author" content="Shashank Muthuraj" />
-        <meta name="robots" content="index, follow" />
-        <meta name="language" content="English" />
-        <link rel="canonical" href="https://shashankmuthuraj.com" />
-        
-        <!-- Open Graph / Facebook -->
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://shashankmuthuraj.com" />
-        <meta property="og:title" content="Shashank Muthuraj - AI/ML Engineer | Portfolio" />
-        <meta property="og:description" content="AI/ML Engineer and Software Engineering Master's candidate. Transforming ideas into tech solutions through deep learning and machine learning." />
-        <meta property="og:image" content="https://shashankmuthuraj.com/images/shashank.jpg" />
-        <meta property="og:site_name" content="Shashank Muthuraj" />
-        
-        <!-- Twitter Card -->
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:url" content="https://shashankmuthuraj.com" />
-        <meta name="twitter:title" content="Shashank Muthuraj - AI/ML Engineer | Portfolio" />
-        <meta name="twitter:description" content="AI/ML Engineer and Software Engineering Master's candidate. Transforming ideas into tech solutions." />
-        <meta name="twitter:image" content="https://shashankmuthuraj.com/images/shashank.jpg" />
-        
-        <!-- Additional Meta Tags -->
-        <meta name="theme-color" content="#000000" />
-        <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
-        <link rel="stylesheet" href="assets/css/main.css" />
-        
-        <!-- Structured Data (JSON-LD) -->
-        <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "Person",
-          "name": "Shashank Muthuraj",
-          "jobTitle": "AI/ML Engineer",
-          "url": "https://shashankmuthuraj.com",
-          "sameAs": [
-            "https://www.linkedin.com/in/shashank-muthuraj/",
-            "https://leetcode.com/u/shashankm2325/"
-          ],
-          "alumniOf": {
-            "@type": "EducationalOrganization",
-            "name": "San Jose State University"
-          },
-          "knowsAbout": [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Deep Learning",
-            "Natural Language Processing",
-            "PyTorch",
-            "Python",
-            "Data Science"
-          ],
-          "description": "AI/ML Engineer and Software Engineering Master's candidate specializing in deep learning and machine learning solutions."
-        }
-        </script>
+<head>
+<meta charset="utf-8">
+<title>Shashank Muthuraj - Data Infrastructure &amp; Cloud Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shashank Muthuraj is a Senior Cloud Engineer at Breakaway Cloud who builds ETL pipelines, data lakes and RAG ingestion with AWS and open-source tools like Apache Iceberg, Spark and Kafka.">
+<meta name="author" content="Shashank Muthuraj">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f11" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://shashankmuthuraj.com">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23131316'/%3E%3Cpath d='M7 8c4 0 5 15 11 15 4 0 5-4 7-7' fill='none' stroke='%238c9dff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
 
-        <!-- Firebase App (the core Firebase SDK) is always required and must be listed first -->
-        <script src="https://www.gstatic.com/firebasejs/8.0.0/firebase-app.js"></script>
-        <!-- Add Firestore -->
-        <script src="https://www.gstatic.com/firebasejs/8.0.0/firebase-firestore.js"></script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shashankmuthuraj.com">
+<meta property="og:title" content="Shashank Muthuraj - Data Infrastructure &amp; Cloud Engineer">
+<meta property="og:description" content="Senior Cloud Engineer building ETL pipelines and data lakes with AWS, Apache Iceberg, Spark and Kafka.">
+<meta property="og:image" content="https://shashankmuthuraj.com/images/og.jpg">
+<meta property="og:site_name" content="Shashank Muthuraj">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shashank Muthuraj - Data Infrastructure &amp; Cloud Engineer">
+<meta name="twitter:description" content="Senior Cloud Engineer building ETL pipelines and data lakes with AWS, Apache Iceberg, Spark and Kafka.">
+<meta name="twitter:image" content="https://shashankmuthuraj.com/images/og.jpg">
 
-        <script type="module">
-            import firebaseConfig from './firebaseConfig.js';
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shashank Muthuraj",
+  "jobTitle": "Senior Cloud Engineer",
+  "worksFor": { "@type": "Organization", "name": "Breakaway Cloud" },
+  "url": "https://shashankmuthuraj.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/shashank-muthuraj/",
+    "https://github.com/shashank2325",
+    "https://leetcode.com/u/shashankm2325/"
+  ],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "San Jose State University" },
+    { "@type": "CollegeOrUniversity", "name": "PES University" }
+  ],
+  "knowsAbout": ["Data Engineering", "Data Infrastructure", "ETL", "Apache Iceberg", "Apache Spark", "Apache Kafka", "AWS", "Data Lakes", "DuckDB", "Terraform", "Retrieval-Augmented Generation"]
+}
+</script>
 
-            firebase.initializeApp(firebaseConfig);
-        </script>
-        <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-    </head>
-    <body class="is-preload">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&display=swap">
 
-        <!-- Wrapper -->
-            <div id="wrapper">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #0f0f11);
+  --ink: light-dark(#131316, #f1f1f3);
+  --soft: light-dark(#62626a, #a0a0a9);
+  --line: light-dark(#e3e3e7, #2a2a2f);
+  --mesh: light-dark(#a9a9b3, #55555f);
+  --accent: light-dark(#1f3fff, #8c9dff);
+  --blue: light-dark(#1f3fff, #2b46ee);
+  --panel: light-dark(#f2f2f4, #1a1a1e);
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Geist, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0; font-weight: 500; }
+p, li { font-weight: 400; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration-color: var(--mesh); text-decoration-thickness: 1px; text-underline-offset: .22em; transition: color .15s; }
+a:hover { color: var(--accent); text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+b { color: var(--ink); font-weight: 500; }
+.wrap { width: min(1160px, 100% - max(10vw, 40px)); margin-inline: auto; }
+.skip { position: absolute; left: -999px; z-index: 2; }
+.skip:focus { left: 16px; top: 16px; padding: 8px 14px; background: var(--ink); color: var(--bg); }
 
-                <!-- Header -->
-                    <header id="header">
-                        <div class="logo">
-                            <span class="icon fas fa-brain solid"></span> <!-- Updated icon -->
-                        </div>
-                        <div class="content">
-                            <div class="inner">
-                                <h1>Shashank Muthuraj</h1>
-                                <p>AI/ML Engineer | Transforming ideas into tech solutions<br />
-                                    Explore my portfolio to see the impact of my work in Artificial Intelligence and Machine Learning.</p>
-                            </div>
-                        </div>
-                        <nav>
-                            <ul>
-                                <li><a href="#intro">Intro</a></li>
-                                <li><a href="#work">Work</a></li>
-                                <li><a href="#projects">Projects</a></li>
-                                <li><a href="#contact">Contact</a></li>
-                                <!--<li><a href="#elements">Elements</a></li>-->
-                            </ul>
-                        </nav>
-                    </header>
+/* Intro */
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 28px; padding-top: 20px; }
+.top a { display: inline-grid; align-items: center; min-height: 44px; text-decoration: none; }
+.top nav { display: flex; gap: clamp(18px, 2.4vw, 32px); color: var(--soft); }
+.name { font-weight: 500; }
+.hero { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
+h1 { max-width: 17em; margin-top: clamp(56px, 11vh, 128px); font-size: clamp(34px, 5vw, 68px); line-height: 1.08; letter-spacing: -.035em; text-wrap: balance; }
+.now { max-width: 34em; margin-top: 26px; color: var(--soft); font-size: clamp(17px, 1.5vw, 20px); line-height: 1.5; }
+.flow { position: relative; flex: 1; display: flex; flex-direction: column; min-height: 300px; margin-top: 28px; padding-bottom: 28px; }
+.plot { position: relative; flex: 1; min-height: 250px; }
+.plot canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stages { position: relative; height: 24px; margin-top: 6px; color: var(--soft); font-size: 15px; line-height: 24px; }
+.stages span { position: absolute; white-space: nowrap; transform: translateX(-50%); }
+.stages span:nth-child(1) { left: 0; transform: none; }
+.stages span:nth-child(2) { left: 20%; }
+.stages span:nth-child(3) { left: 40%; }
+.stages span:nth-child(4) { left: 60%; }
+.stages span:nth-child(5) { left: 80%; }
+.stages span:nth-child(6) { right: 0; transform: none; }
 
-                <!-- Main -->
-                    <div id="main">
+/* Lower page */
+section { padding-top: clamp(88px, 12vw, 184px); }
+h2 { font-size: clamp(46px, 8.4vw, 116px); font-weight: 500; line-height: .95; letter-spacing: -.055em; margin-bottom: clamp(32px, 5vw, 72px); }
+.panel { padding: clamp(24px, 4vw, 56px); border-radius: clamp(22px, 2.6vw, 36px); background: var(--panel); }
+.blue { background: var(--blue); color: #fff; }
+.night { background: light-dark(#131316, #1d1d22); color: #fff; }
+.case { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center; }
+.case + .case, .case + .cards { margin-top: 16px; }
+.case h3 { font-size: clamp(32px, 4.3vw, 60px); line-height: 1.02; letter-spacing: -.045em; text-wrap: balance; }
+.case p { margin-top: 20px; color: #ffffffd9; }
+.case svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font: 500 15px Geist, sans-serif; fill: currentColor; }
+.case dl { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0; padding-top: clamp(22px, 2.6vw, 36px); border-top: 1px solid #ffffff4d; }
+.case dl.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.case dl div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.case dd { margin: 0; font-size: clamp(34px, 4.6vw, 66px); font-weight: 500; line-height: 1; letter-spacing: -.055em; }
+.case dt { margin-top: 8px; color: #ffffffd9; font-size: 16px; line-height: 1.35; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.cards .panel { display: flex; flex-direction: column; padding: clamp(24px, 2.8vw, 38px); }
+.cards svg { display: block; width: 100%; height: auto; margin-bottom: clamp(24px, 3vw, 40px); color: var(--ink); }
+.cards h3 { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1; letter-spacing: -.035em; }
+.cards p { margin-top: 10px; color: var(--soft); }
 
-                        <!-- Intro -->
-                            <article id="intro">
-                                <h2 class="major">Intro</h2>
-                                <span class="image main"><img src="images/shashank.jpg" alt="Shashank Muthuraj" width="auto" height="auto" /></span>
-                                <p>Welcome! I'm Shashank Muthuraj, an AI/ML Engineer and a Master of Science in Software Engineering candidate at San Jose State University. Originating from a strong foundation in Computer Science with a Bachelor of Technology from PES University, Bangalore, I am passionate about deep learning, machine learning, and transforming complex ideas into innovative solutions. My technical proficiency spans Python, PyTorch, and various other ML technologies, focused particularly in deep learning and natural language processing. Dive into my portfolio to see the projects I've worked on and the technologies I've mastered.</p>
-                                <p>For a closer look at my work and the impact of my projects, please check out my <a href="#projects">projects section</a>.</p>
-                            </article>
+.lately { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; margin-top: clamp(88px, 12vw, 184px); background: #ffd94d; color: #131316; }
+.lately h2 { margin: 0; font-size: clamp(38px, 5.4vw, 76px); line-height: .98; }
+.lately p { margin-top: 22px; font-size: 18px; }
+.race { display: grid; gap: 22px; }
+.race div { display: grid; gap: 8px; font-weight: 500; }
+.race i { display: block; height: clamp(44px, 5vw, 68px); border-radius: 12px; background: #131316; transform-origin: left; }
+.race div + div i { background: repeating-linear-gradient(90deg, #131316 0 10%, transparent 10% 12.5%); opacity: .38; }
+.race small { font-size: 14px; }
 
-                        <!-- Work -->
-                        <article id="work">
-                            <h2 class="major">Work Experience</h2>
-                            <span class="image main"><img src="images/wr.jpg" alt="Shashank Muthuraj" width="auto" height="auto" /></span>
+.jobs li { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.5fr) minmax(0, .75fr); gap: 12px clamp(24px, 4vw, 64px); padding-block: clamp(28px, 3.6vw, 48px); border-top: 1px solid var(--line); }
+.jobs h3 { font-size: clamp(32px, 4vw, 56px); line-height: 1; letter-spacing: -.045em; }
+.jobs h3 + p { margin-top: 12px; color: var(--soft); }
+.jobs strong { display: block; font-size: 19px; font-weight: 500; line-height: 1.4; }
+.jobs strong + p { margin-top: 6px; color: var(--soft); }
+.jobs .fig { font-size: 15px; color: var(--soft); line-height: 1.35; }
+.jobs .fig b { display: block; margin-bottom: 6px; color: var(--accent); font-size: clamp(32px, 4vw, 56px); line-height: 1; letter-spacing: -.045em; }
 
-                            <div class="timeline-item">
-                                <div class="timeline-icon">
-                                    <span class="year">Aug 2025 - Present</span>
-                                </div>
-                                <div class="timeline-content">
-                                    <h4>AWS Cloud Engineer, Red Oak Strategic, Alexandria, VA</h4>
-                                    <p>Working on really cool stuff! Building and scaling innovative cloud infrastructure solutions on AWS, leveraging cutting-edge technologies to solve complex challenges and drive impactful results.</p>
-                                </div>
-                            </div>
-                            
-                            <div class="timeline-item">
-                                <div class="timeline-icon">
-                                    <span class="year">May 2024 - Dec 2024</span>
-                                </div>
-                                <div class="timeline-content">
-                                    <h4>Machine Learning Engineer Intern, KanTime, Plano, TX</h4>
-                                    <p>I led the development of a distributed data pipeline using PySpark to process over 500,000 patient records, resulting in a 30% increase in ingestion speed and a 25% reduction in data processing costs. I also owned the end-to-end fine-tuning of ClinicalBERT with PyTorch and QLoRA techniques for multilabel classification of ICD-10 codes, which improved model accuracy by 40% and reduced manual medical coding efforts by approximately 15 hours per week. Additionally, I developed LLM-based automation solutions for medical coding, significantly enhancing diagnosis prediction and streamlining patient onboarding workflows.</p>
-                                </div>
-                            </div>
-                            
-                            <div class="timeline">
-                                <div class="timeline-item">
-                                    <div class="timeline-icon">
-                                        <span class="year">Jul 2022 - Jul 2023</span>
-                                    </div>
-                                    <div class="timeline-content">
-                                        <h4>Software Engineer, SAP Labs, Bangalore, India</h4>
-                                        <p>I spearheaded backend development for SAP Joule, driving a 20% improvement in chatbot operational efficiency by implementing machine learning-based intent and entity classification, integrated with technologies such as Java, Spring Boot, Hana DB, and Kafka. I optimized the microservices architecture to handle over 1 million monthly requests, working closely with cross-functional teams in Scrum sprints to refine conversational flows and enhance user satisfaction by 30%. Additionally, I built and automated CI/CD pipelines using Docker and Kubernetes, which shortened release cycles by 40% while ensuring 99.9% system uptime in production environments.</p>
-                                    </div>
-                                </div>
-                                
-                                <div class="timeline-item">
-                                    <div class="timeline-icon">
-                                        <span class="year">Jan 2022 - Jun 2022</span>
-                                    </div>
-                                    <div class="timeline-content">
-                                        <h4>Data Scientist, SAP Labs Bangalore, India</h4>
-                                        <p>I implemented the DBSCAN algorithm to enhance point-based anomaly detection, which led to a 15% improvement in system monitoring accuracy within the SAP Focused RUN environment, thereby strengthening overall reliability. Working alongside ML engineers, I helped transition prototypes into deployable models by standardizing preprocessing pipelines, containerizing training workflows, and ensuring reproducibility across staging environments. Additionally, I developed an evaluation framework that incorporated rule-based labeling and domain expert feedback to validate clustering results, enabling iterative tuning of DBSCAN parameters and improving anomaly detection efficiency.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <p>For a more in-depth look at my projects and technical contributions, check out the <a href="#projects">projects section</a>.</p>
-                        </article>
+.layers li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 4fr); gap: 6px 32px; align-items: baseline; padding: clamp(18px, 2vw, 28px) clamp(20px, 3vw, 40px); background: var(--panel); }
+.layers li + li { margin-top: 4px; }
+.layers li:first-child { border-radius: 28px 28px 6px 6px; }
+.layers li:last-child { border-radius: 6px 6px 28px 28px; }
+.layers .store { background: var(--blue); color: #fff; }
+.layers h3 { font-size: 17px; }
+.layers p { font-size: clamp(21px, 2.5vw, 34px); font-weight: 500; line-height: 1.25; letter-spacing: -.035em; }
 
-                        <!-- About -->
-                            <article id="projects">
-                                <h2 class="major">Projects</h2>
-                                <span class="image main"><img src="images/dl.jpg" alt="Shashank Muthuraj" width="auto" height="auto" /></span>
-                                <p>Here are some of the key projects that showcase my expertise in AI and ML technologies:</p>
+.layers span { color: var(--soft); }
+.layers .store span { color: #ffffffc4; }
+.note { margin: calc(clamp(32px, 5vw, 72px) * -.55) 0 clamp(26px, 3vw, 40px); color: var(--soft); font-size: 18px; }
 
-                                    <div class="project">
-                                        <h3>SwiftSelect: AI-powered Recruitment Platform <span style="font-weight:normal;"></span></h3>
-                                        <p>Designed an AI-driven recruitment platform leveraging Semantic Textual Similarity (STS) and transformer-based embeddings for accurate candidate-job matching. Open-sourced a fine-tuned LoRA adapter model on HuggingFace with over 1,000 downloads, enabling efficient semantic matching between resumes and job descriptions. Deployed real-time inference models on AWS SageMaker using FastAPI and EKS, implementing model quantization to achieve sub-100ms response times at scale. Orchestrated an end-to-end MLOps pipeline with automated training, evaluation, and deployment using SageMaker Pipelines, incorporating CI/CD and A/B testing frameworks.</p>
-                                    </div>
-                                    <div class="project">
-                                        <h3>Visa Support Virtual Assistant (RAG)</h3>
-                                        <p>Developed a virtual assistant for F1 and H1B visa applicants using a Retrieval-Augmented Generation (RAG) framework to provide context-aware responses, reducing manual query resolution time by 40%. Leveraged FAISS indexing with LLaMA 3.1-8B and Mistral 7B for document retrieval, achieving a 98% recall rate on a 30,000-word corpus of official documents. Fine-tuned both models with Direct Preference Optimization (DPO) to improve policy adherence and reduce visa-related inaccuracies. Optimized inference pipelines for speed and reliability in production.</p>
-                                    </div>
-                                    <div class="project">
-                                        <h3>AI-Driven Foot Traffic Monitoring: A New Era of Retail Insight</h3>
-                                        <p>Developed an advanced AI system to analyze retail foot traffic using TensorFlow, OpenCV, YOLOv5, and Python. This solution was integrated with existing CCTV systems to enable real-time monitoring and data analysis, complete with a web interface built using HTML, CSS, and JavaScript for insightful analytics. The project emphasized accuracy, scalability, and cost-effectiveness, revolutionizing traditional retail foot traffic analysis methods.</p>
-                                    </div>
-                                    <div class="project">
-                                        <h3>Cyberbullying Detection System</h3>
-                                        <p>Pioneered a sophisticated cyberbullying detection system utilizing advanced machine learning models like RoBERTa, SVM, Ridge Classification, and XGBoost. The system achieves high accuracy in identifying instances of cyberbullying across various categories, demonstrating its robustness and potential for social media integration to augment online safety.</p>
-                                    </div>
-                                    <div class="project">
-                                        <h3>Predictive Analytics of Economic Factors</h3>
-                                        <p>Analyzed the effect of economic patterns and their path towards stability, especially during the pandemic, to enhance the decision-making abilities of business groups. Employed a combined model including Linear Regression, the Winter-Holtz method, SARIMA, and LSTM to provide valuable and accurate insights.</p>
-                                    </div>
-                            </article>
+.open { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center; }
+.open h3 { font-size: clamp(32px, 4.3vw, 60px); line-height: 1.02; letter-spacing: -.045em; }
+.open p { margin-top: 20px; color: var(--soft); font-size: 18px; }
+.open svg { display: block; width: 100%; height: auto; }
+.proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(32px, 4vw, 56px) clamp(24px, 4vw, 56px); margin-top: clamp(36px, 4.5vw, 64px); }
+.proof h3 { font-size: clamp(24px, 2.6vw, 36px); line-height: 1.08; letter-spacing: -.04em; }
+.proof p { margin-top: 8px; color: var(--soft); }
+.ready { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px clamp(24px, 4vw, 56px); margin-top: clamp(36px, 4.5vw, 64px); padding-top: clamp(28px, 3vw, 40px); border-top: 1px solid var(--line); }
+.ready h3 { font-size: 19px; }
+.ready p { max-width: 32em; color: var(--soft); font-size: clamp(20px, 2vw, 27px); line-height: 1.38; letter-spacing: -.02em; text-wrap: pretty; }
 
-                        <!-- Contact -->
-                        <article id="contact">
-                            <h2 class="major">Contact</h2>
-                            <p2> I'm always excited to connect with fellow enthusiasts, professionals, and anyone passionate about Machine Learning and technology. Whether you have a question, want to collaborate on a project, or just want to chat, feel free to reach out! You can contact me through the form below or connect with me on LinkedIn. Looking forward to hearing from you!</p2>
-                            <br>
-                            <br>
-                            <form id="yourFormId" method="post">
-                                <div class="field half">
-                                    <label for="name">Name</label>
-                                    <input type="text" name="name" id="name" required>
-                                </div>
-                                <div class="field half">
-                                    <label for="email">Email</label>
-                                    <input type="email" name="email" id="email" required>
-                                </div>
-                                <div class="field">
-                                    <label for="message">Message</label>
-                                    <textarea name="message" id="message" rows="4" required></textarea>
-                                </div>
-                                <ul class="actions">
-                                    <li><input type="submit" value="Send Message" class="primary" /></li>
-                                    <li><input type="reset" value="Reset" /></li>
-                                </ul>
-                            </form>
-                            <div class="message-container">
-                                <div id="formMessage" class="hidden"></div>
-                            </div>
-                            <ul class="icons">
-                                <li><a href="https://www.linkedin.com/in/shashank-muthuraj/" class="icon brands fa-linkedin"><span class="label">Twitter</span></a></li>
-                                <li><a href="https://leetcode.com/u/shashankm2325/"><img src="images/lc.png" style="width:20px; height:20px;"><span class="label"></span></a></li>
-                                <li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-                            </ul>
-                        </article>
-                        <script type = "module">
-                            document.getElementById('yourFormId').addEventListener('submit', function(event) {
-                                event.preventDefault();
-                        
-                                var db = firebase.firestore();
-                                var name = document.getElementById('name').value;
-                                var email = document.getElementById('email').value;
-                                var message = document.getElementById('message').value;
-                                var formMessage = document.getElementById('formMessage');
-                        
-                                db.collection("messages").add({
-                                    name: name,
-                                    email: email,
-                                    message: message,
-                                    timestamp: firebase.firestore.FieldValue.serverTimestamp()
-                                })
-                                .then(function(docRef) {
-                                    console.log("Document written with ID: ", docRef.id);
-                                    formMessage.className = "message success";
-                                    formMessage.innerHTML = "Message sent successfully!";
-                                    formMessage.classList.remove("hidden");
-                                    document.getElementById('yourFormId').reset();
-                                })
-                                .catch(function(error) {
-                                    console.error("Error adding document: ", error);
-                                    formMessage.className = "message error";
-                                    formMessage.innerHTML = "Error sending message: " + error.message;
-                                    formMessage.classList.remove("hidden");
-                                });
-                            });
-                        </script>
+.creds { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.creds li { grid-column: span 2; display: flex; flex-direction: column; justify-content: space-between; gap: 56px; padding: clamp(22px, 2.4vw, 32px); }
+.creds li:nth-child(n+4) { grid-column: span 3; }
+.creds h3 { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.08; letter-spacing: -.035em; }
+.creds p { color: var(--soft); }
+.creds .night p { color: #ffffffb8; }
 
-                        <!-- Elements -->
+/* Contact, edge to edge */
+.contact { margin: clamp(88px, 12vw, 184px) calc(50% - 50vw) 0; padding: clamp(56px, 8vw, 120px) max(5vw, 20px, 50vw - 580px) 28px; background: var(--blue); color: #fff; }
+.contact .cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 44px clamp(40px, 7vw, 100px); }
+.contact h2 { margin: 0; }
+.contact .cols > div p { max-width: 26em; margin-top: 26px; font-size: 19px; }
+form { display: grid; gap: 22px; }
+label { display: grid; gap: 4px; font-size: 15px; }
+input, textarea { width: 100%; min-height: 48px; padding: 9px 0; border: 0; border-bottom: 1px solid #ffffff99; border-radius: 0; background: none; color: #fff; font: inherit; font-size: 19px; }
+input:focus, textarea:focus { outline: 0; border-color: #fff; box-shadow: 0 1px #fff; }
+textarea { resize: vertical; }
+button { justify-self: start; min-height: 54px; padding: 0 28px; border: 0; border-radius: 99px; background: #fff; color: #131316; font: inherit; font-weight: 500; cursor: pointer; transition: background .15s; }
+button:hover { background: #ffd94d; }
+button:disabled { opacity: .6; cursor: wait; }
+#formMessage { min-height: 1.6em; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 28px; margin-top: clamp(64px, 9vw, 130px); font-size: 15px; }
+footer ul { display: flex; gap: 24px; }
+footer li a, footer span { display: inline-grid; align-items: center; min-height: 44px; }
+.contact a { text-decoration-color: #ffffff99; }
+.contact a:hover { color: #ffd94d; }
 
-                    </div>
+@media (max-width: 760px) {
+  .case, .open, .ready, .lately, .jobs li, .layers li, .contact .cols { grid-template-columns: minmax(0, 1fr); }
+  .case dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #compaction text, #access text { font-size: 20px; }
+  .creds li, .creds li:nth-child(n+4) { grid-column: 1 / -1; gap: 28px; }
+  .stages span:nth-child(even) { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .panel { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 50%; }
+    .race i { animation: run linear both; animation-timeline: view(); animation-range: entry 30% cover 42%; }
+    @keyframes rise { from { transform: translateY(48px); } }
+    @keyframes run { from { transform: scaleX(.12); } }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  a, button { transition: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-                <!-- Footer -->
-                    <footer id="footer">
-                        <p class="copyright">&copy; Shashank Muthuraj</a></p>
-                    </footer>
+<div class="hero" id="intro">
+  <header class="wrap top">
+    <a class="name" href="#intro">Shashank Muthuraj</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#open-source">Open source</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <h1>I build the data infrastructure that analytics and AI run on.</h1>
+    <p class="now">Senior Cloud Engineer at Breakaway Cloud, near Washington, DC. I work with AWS and open-source tools like Apache Iceberg, Spark and Kafka.</p>
+  </div>
+  <div class="flow" role="img" aria-label="Diagram of a data lake pipeline: changes are captured from source tables, land in raw storage, are transformed, and are written to Apache Iceberg tables for query engines to read">
+    <div class="plot"><canvas id="flow"></canvas></div>
+    <div class="wrap stages" aria-hidden="true">
+      <span>Sources</span><span>Capture</span><span>Raw storage</span><span>Transform</span><span>Apache Iceberg</span><span>Query engines</span>
+    </div>
+  </div>
+</div>
 
-            </div>
+<main id="main" class="wrap">
+  <section id="work">
+    <h2>Selected work</h2>
 
-        <!-- BG -->
-            <div id="bg"></div>
+    <article class="panel case blue">
+      <div>
+        <h3>A serverless data lake for <span style="white-space:nowrap">public-sector</span> records</h3>
+        <p>I led the team that designed and ran a change data capture (CDC) pipeline to replace a legacy SQL Server BI stack. DMS streamed changes into S3, Step Functions and Lambda processed them, and Athena wrote them to Apache Iceberg.</p>
+        <p>I owned the Iceberg table lifecycle: schema evolution, partitioning and the compaction schedule that kept storage and KMS costs down. On top was a Redshift Serverless layer governed by Lake Formation, with the infrastructure provisioned in Terraform.</p>
+      </div>
+      <svg id="compaction" viewBox="0 0 520 380" role="img" aria-label="Many small files being compacted into a few large ones"></svg>
+      <dl>
+        <div><dt>records</dt><dd>~950M</dd></div>
+        <div><dt>tables</dt><dd>420</dd></div>
+        <div><dt>batch jobs a day</dt><dd>50K+</dd></div>
+        <div><dt>pipeline success rate</dt><dd>99.93%</dd></div>
+      </dl>
+    </article>
 
-        <!-- Scripts -->
-            <script src="assets/js/jquery.min.js"></script>
-            <script src="assets/js/browser.min.js"></script>
-            <script src="assets/js/breakpoints.min.js"></script>
-            <script src="assets/js/util.js"></script>
-            <script src="assets/js/main.js"></script>
+    <article class="panel case night">
+      <div>
+        <h3>Ingestion for an enterprise RAG platform</h3>
+        <p>For a Fortune 500 pharmaceutical company, I led the pipeline that brings files from several electronic lab notebook systems into a Bedrock knowledge base. It loads new files incrementally and never changes the source data.</p>
+        <p>Every document carries metadata that traces it back to its source. Permissions are checked at query time, so people get answers only from documents they’re allowed to see.</p>
+      </div>
+      <svg id="access" viewBox="0 0 520 380" role="img" aria-label="A large set of documents filtered down to the ones a person has permission to see"></svg>
+      <dl class="two">
+        <div><dt>files</dt><dd>1.5M+</dd></div>
+        <div><dt>of data ingested</dt><dd>1+ TB</dd></div>
+      </dl>
+    </article>
 
-    </body>
+    <div class="cards">
+      <article class="panel">
+        <svg id="ads" viewBox="0 0 480 200" aria-hidden="true"></svg>
+        <h3>Ad attribution pipeline</h3>
+        <p>Processes impression logs from The Trade Desk with Polars and Step Functions.</p>
+      </article>
+      <article class="panel">
+        <svg id="tables" viewBox="0 0 480 200" aria-hidden="true"></svg>
+        <h3>SQL Server to Redshift</h3>
+        <p>Moved stored procedures to late-binding views on Redshift Serverless and reconciled row counts between source and target.</p>
+      </article>
+      <article class="panel">
+        <svg id="ocr" viewBox="0 0 480 200" aria-hidden="true"></svg>
+        <h3>Document processing</h3>
+        <p>OCR pipelines on AWS Textract for a financial services firm.</p>
+      </article>
+      <article class="panel">
+        <svg id="agent" viewBox="0 0 480 200" aria-hidden="true"></svg>
+        <h3>Procurement agent</h3>
+        <p>An agent on Bedrock AgentCore that uses Step Functions, Textract, Microsoft Graph and a read-only NetSuite MCP server.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="open-source">
+    <h2>Open at the core</h2>
+    <div class="panel open">
+      <div>
+        <h3>Same tables, any engine</h3>
+        <p>AWS is where I do most of my work, but the data shouldn’t be locked into it. That’s why I like Apache Iceberg: the tables sit in ordinary object storage, and Spark, Trino, DuckDB or Snowflake can all read them.</p>
+      </div>
+      <svg id="engines" viewBox="0 0 440 340" role="img" aria-label="One set of Apache Iceberg tables being read by Spark, Trino, DuckDB, Athena, Redshift and Snowflake"></svg>
+    </div>
+    <ul class="proof">
+      <li><h3>Apache Iceberg</h3><p>The table format behind a data lake of about 950 million records.</p></li>
+      <li><h3>Apache Spark</h3><p>A distributed PySpark pipeline for 500,000+ patient records.</p></li>
+      <li><h3>Apache Kafka</h3><p>Messaging between the services behind SAP Joule.</p></li>
+      <li><h3>Polars</h3><p>Impression log processing for ad attribution.</p></li>
+      <li><h3>Kubernetes</h3><p>Automated releases at SAP, cutting release cycles by 40%.</p></li>
+      <li><h3>LangGraph</h3><p>A chatbot with memory and live search, built in under 30 minutes.</p></li>
+    </ul>
+    <div class="ready">
+      <h3>Ready when you are</h3>
+      <p>I’ve also learned <b>Apache Airflow</b>, <b>Apache Hudi</b>, <b>dbt</b> and <b>DuckDB</b>. I haven’t needed them on a client project yet, but I’m ready to use them when the work calls for it.</p>
+    </div>
+  </section>
+
+  <article class="panel lately">
+    <div>
+      <h2>Lately, I’m into DuckDB</h2>
+      <p>Amazon Athena now has a DuckDB engine in preview. It races a single node against a distributed run and bills you only for the winner. The single node wins more often than you’d expect, which says a lot about how much hardware we throw at problems that don’t need it.</p>
+    </div>
+    <div class="race">
+      <div>Single node <i></i></div>
+      <div>Distributed <i style="width:68%"></i></div>
+      <small>An illustration, not a benchmark.</small>
+    </div>
+  </article>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="jobs">
+      <li>
+        <div><h3>Breakaway Cloud</h3><p>Aug 2025 – now</p></div>
+        <div><strong>Senior Cloud Engineer</strong><p>Data lakes, pipelines and AI platforms for clients, from architecture and cost models through delivery and executive presentations.</p></div>
+        <p class="fig"><b>2+ TB</b>processed through distributed pipelines</p>
+      </li>
+      <li>
+        <div><h3>KanTime</h3><p>May – Dec 2024</p></div>
+        <div><strong>Machine Learning Engineer Intern</strong><p>Led a distributed PySpark pipeline for 500,000+ patient records and cut processing costs by 25%. Also fine-tuned ClinicalBERT for medical coding.</p></div>
+        <p class="fig"><b>30%</b>faster ingestion</p>
+      </li>
+      <li>
+        <div><h3>SAP</h3><p>Jul 2022 – Jul 2023</p></div>
+        <div><strong>Software Engineer</strong><p>Led backend development for SAP Joule at 99.9% uptime and built the Kafka layer that carries messages between its services.</p></div>
+        <p class="fig"><b>1M+</b>requests a month</p>
+      </li>
+      <li>
+        <div><h3>SAP</h3><p>Jan – Jun 2022</p></div>
+        <div><strong>Data Scientist Intern</strong><p>Built anomaly detection for system monitoring and the evaluation framework used to tune it.</p></div>
+        <p class="fig"><b>15%</b>better monitoring accuracy</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="stack">
+    <h2>My stack</h2>
+    <p class="note">Open tools and languages come first. Managed services and vendor tools are in grey.</p>
+    <ul class="layers">
+      <li><h3>AI</h3><p>LangGraph, Strands Agents, MCP, PyTorch, <span>Bedrock, AgentCore</span></p></li>
+      <li><h3>Query and govern</h3><p><span>Athena, Redshift Serverless, Lake Formation, Snowflake</span></p></li>
+      <li class="store"><h3>Store</h3><p>Apache Iceberg, PostgreSQL, <span>S3, DynamoDB</span></p></li>
+      <li><h3>Process</h3><p>Apache Spark, Polars, <span>Glue, Step Functions, Lambda</span></p></li>
+      <li><h3>Ingest</h3><p>Apache Kafka, <span>AWS DMS</span></p></li>
+      <li><h3>Run</h3><p>Kubernetes, Docker, Prometheus, <span>Terraform, GitHub Actions, AWS GovCloud</span></p></li>
+      <li><h3>Write</h3><p>Python, SQL, Java, Rust</p></li>
+    </ul>
+  </section>
+
+  <section id="credentials">
+    <h2>Credentials</h2>
+    <ul class="creds">
+      <li class="panel night"><p>AWS Certified, Professional</p><h3>Generative AI Developer</h3></li>
+      <li class="panel night"><p>AWS Certified, Associate</p><h3>Machine Learning Engineer</h3></li>
+      <li class="panel night"><p>AWS Certified, Associate</p><h3>Developer</h3></li>
+      <li class="panel"><p>San José State University, 2023 – 2025</p><h3>MS, Software Engineering</h3></li>
+      <li class="panel"><p>PES University, 2018 – 2022</p><h3>BTech, Computer Science</h3></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="cols">
+      <div>
+        <h2>Get in touch</h2>
+        <p>Got a question or a project in mind, or just want to talk data? Send me a message.</p>
+      </div>
+      <form id="contactForm" method="post">
+        <label for="name">Name <input id="name" name="name" type="text" autocomplete="name" required></label>
+        <label for="email">Email <input id="email" name="email" type="email" autocomplete="email" required></label>
+        <label for="message">Message <textarea id="message" name="message" rows="4" required></textarea></label>
+        <button type="submit">Send message</button>
+        <p id="formMessage" role="status"></p>
+      </form>
+    </div>
+    <footer>
+      <span>© Shashank Muthuraj</span>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/shashank-muthuraj/">LinkedIn</a></li>
+        <li><a href="https://github.com/shashank2325">GitHub</a></li>
+        <li><a href="https://leetcode.com/u/shashankm2325/">LeetCode</a></li>
+      </ul>
+    </footer>
+  </section>
+</main>
+
+<script>
+{
+  // Project diagrams
+  const put = (id, markup) => { document.getElementById(id).innerHTML = markup; };
+  const times = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
+  const box = (x, y, w, h, extra = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" ${extra}/>`;
+  const wave = (x1, y1, x2, y2) => `M${x1} ${y1}C${(x1 + x2) / 2} ${y1} ${(x1 + x2) / 2} ${y2} ${x2} ${y2}`;
+
+  put('compaction',
+    times(96, (i) => { const s = 8 + (i * 7) % 11; return box((i % 8) * 24 + (20 - s) / 2, 40 + Math.floor(i / 8) * 28 + (24 - s) / 2, s, s, `fill="#fff" opacity="${.45 + (i * 5 % 6) / 10}"`); }) +
+    times(12, (i) => `<path d="${wave(200, 52 + i * 28, 330, 90 + Math.floor(i / 3) * 84 + (i % 3 - 1) * 14)}" fill="none" stroke="#fff" opacity=".55"/>`) +
+    times(4, (i) => box(334, 46 + i * 84, 186, 74, 'fill="#fff"')) +
+    '<text x="0" y="18">Small files</text><text x="334" y="18">After compaction</text>');
+
+  const allowed = (i) => (i * 37 + 11) % 100 < 22;
+  const page = (x, y, on) => `<path d="M${x} ${y}h11l6 6v16h-17z" fill="${on ? '#8c9dff' : 'none'}" stroke="${on ? '#8c9dff' : '#ffffff59'}"/>`;
+  const picked = Array.from({ length: 108 }, (_, i) => i).filter(allowed);
+  put('access',
+    times(108, (i) => page((i % 9) * 29 + 1, 42 + Math.floor(i / 9) * 28, allowed(i))) +
+    picked.map((i, k) => `<path d="${wave((i % 9) * 29 + 20, 53 + Math.floor(i / 9) * 28, 398, 98 + Math.floor(k / 4) * 34)}" fill="none" stroke="#8c9dff" opacity=".35"/>`).join('') +
+    picked.map((_, k) => page(404 + (k % 4) * 29, 87 + Math.floor(k / 4) * 34, true)).join('') +
+    '<text x="0" y="18">All documents</text><text x="404" y="18">What you see</text>');
+
+  put('engines',
+    ['Spark', 'Trino', 'DuckDB', 'Athena', 'Redshift', 'Snowflake'].map((name, i) => {
+      const y = 28 + i * 57;
+      return times(5, (k) => `<path d="${wave(172, 98 + (i * 5 + k) * 5, 312, y - 6 + k * 3)}" fill="none" stroke="var(--accent)" opacity=".6"/>`) +
+        `<rect x="312" y="${y - 21}" width="126" height="42" rx="21" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/><text x="375" y="${y + 5}" text-anchor="middle" style="font-size:16px">${name}</text>`;
+    }).join('') +
+    times(5, (i) => box(2, 92 + i * 32, 170, 27, `fill="var(--accent)" opacity="${1 - i * .15}"`)) +
+    '<text x="2" y="76" style="font-size:16px">Apache Iceberg tables</text>');
+
+  put('ads',
+    times(150, (i) => `<circle cx="${8 + (Math.abs(Math.sin(i * 12.9898) * 43758.5) % 1) * 236}" cy="${10 + (Math.abs(Math.sin(i * 78.233) * 12543.1) % 1) * 180}" r="2.6" fill="currentColor" opacity="${i % 6 ? .28 : 1}"/>`) +
+    [150, 108, 176, 64, 126].map((h, i) => box(300 + i * 37, 195 - h, 28, h, `fill="${i === 2 ? 'var(--accent)' : 'currentColor'}" ${i === 2 ? '' : 'opacity=".85"'}`)).join(''));
+
+  put('tables',
+    times(6, (i) => box(0, 8 + i * 32, 170, 24, `fill="currentColor" opacity="${i ? .16 : 1}"`) + box(310, 8 + i * 32, 170, 24, `fill="${i ? 'currentColor' : 'var(--accent)'}" opacity="${i ? .16 : 1}"`) +
+      `<path d="M178 ${20 + i * 32}H302" stroke="var(--accent)" stroke-width="1.5" ${i ? '' : 'opacity="0"'}/>` + (i ? `<circle cx="240" cy="${20 + i * 32}" r="5" fill="var(--accent)"/>` : '')));
+
+  put('ocr',
+    '<path d="M20 4h130l34 34v158H20z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M150 4v34h34" fill="none" stroke="currentColor" stroke-width="1.5"/>' +
+    [[40, 34, 80], [40, 66, 122], [40, 98, 96], [40, 130, 122], [40, 162, 60]].map(([x, y, w], i) => box(x, y, w, 12, 'fill="currentColor" opacity=".28"') +
+      (i % 2 ? '' : `<rect x="${x - 7}" y="${y - 7}" width="${w + 14}" height="26" rx="4" fill="none" stroke="var(--accent)" stroke-width="2"/><path d="${wave(x + w + 8, y + 6, 290, 40 + i * 30)}" fill="none" stroke="var(--accent)" stroke-width="1.5"/>`)).join('') +
+    times(3, (i) => box(296, 20 + i * 60, 184, 40, 'fill="currentColor" opacity=".1"') + box(310, 35 + i * 60, 46, 10, 'fill="currentColor" opacity=".45"') + box(372, 35 + i * 60, 90 - i * 18, 10, 'fill="var(--accent)"')));
+
+  put('agent',
+    [[70, 34, 'Textract'], [410, 34, 'NetSuite'], [78, 170, 'Step Functions'], [402, 170, 'Microsoft Graph']].map(([x, y, name]) =>
+      `<path d="M240 100L${x} ${y}" stroke="var(--accent)" stroke-width="1.5"/><rect x="${x - 70}" y="${y - 21}" width="140" height="42" rx="21" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/><text x="${x}" y="${y + 5}" text-anchor="middle">${name}</text>`).join('') +
+    '<circle cx="240" cy="100" r="38" fill="var(--accent)"/><text x="240" y="105" text-anchor="middle" style="fill:var(--bg)">Agent</text>');
+}
+</script>
+
+<script>
+{
+  // Each line is a table: tangled at the source, sorted and partitioned by the time it reaches Iceberg.
+  const canvas = document.getElementById('flow');
+  const ctx = canvas.getContext('2d');
+  const still = document.createElement('canvas');
+  const labels = [...document.querySelectorAll('.stages span')];
+  const N = 84, BANDS = 7;
+  let seed = 11;
+  const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const order = Array.from({ length: N }, (_, i) => i);
+  for (let i = N - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+
+  // Vertical position (-1 to 1) of line i at each stage
+  const lines = order.map((from, i) => {
+    const even = (i / (N - 1)) * 2 - 1, band = Math.floor(i / (N / BANDS)), inBand = (i % (N / BANDS)) / (N / BANDS - 1) - .5;
+    const banded = (band / (BANDS - 1)) * 2 - 1;
+    return [(from / (N - 1)) * 2 - 1, even * .2, even * .55, even * .95, banded * .86 + inBand * .13, banded * .4 + inBand * .05];
+  });
+  const pulses = Array.from({ length: 26 }, () => ({ line: Math.floor(rand() * N), at: rand(), speed: .035 + rand() * .03 }));
+
+  let w = 0, h = 0, dpr = 1, xs = [], accent = '';
+  const yAt = (v) => h * .5 + v * h * .4;
+  const position = (line, x) => {
+    const p = lines[line];
+    if (x <= xs[0]) return yAt(p[0]);
+    for (let s = 1; s < xs.length; s++) if (x <= xs[s]) {
+      const t = (x - xs[s - 1]) / (xs[s] - xs[s - 1]), e = t * t * (3 - 2 * t);
+      return yAt(p[s - 1] + (p[s] - p[s - 1]) * e);
+    }
+    return yAt(p[p.length - 1]);
+  };
+  const trace = (c, line, from, to) => { c.beginPath(); for (let x = from; x < to; x += 5) c.lineTo(x, position(line, x)); c.lineTo(to, position(line, to)); };
+
+  const layout = () => {
+    w = canvas.clientWidth; h = canvas.clientHeight; dpr = Math.min(devicePixelRatio || 1, 2);
+    if (!w || !h) return;
+    for (const c of [canvas, still]) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); }
+    const box = labels[0].parentElement.getBoundingClientRect(), left = box.left - canvas.getBoundingClientRect().left;
+    xs = labels.map((_, i) => left + box.width * i / (labels.length - 1));
+    const css = getComputedStyle(canvas), color = (name) => { canvas.style.color = `var(${name})`; return css.color; };
+    const mesh = color('--mesh'), ink = color('--ink'); accent = color('--accent');
+    const c = still.getContext('2d');
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    c.strokeStyle = mesh; c.lineWidth = w < 700 ? .6 : .9; c.globalAlpha = .75;
+    for (let i = 0; i < N; i++) { trace(c, i, 0, w); c.stroke(); }
+    c.globalAlpha = 1; c.strokeStyle = ink; c.lineWidth = 1.5;
+    for (let s = 1; s < xs.length - 1; s++) {
+      const reach = Math.max(...lines.map((l) => Math.abs(l[s])));
+      c.beginPath(); c.moveTo(xs[s], yAt(-reach) - 7); c.lineTo(xs[s], yAt(reach) + 7); c.stroke();
+    }
+    paint();
+  };
+  const paint = () => {
+    if (!w || !h) return;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(still, 0, 0);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.strokeStyle = accent; ctx.lineWidth = 2.2; ctx.lineCap = 'round';
+    const size = Math.min(46, w * .06);
+    for (const p of pulses) { const x = p.at * (w + size) - size; trace(ctx, p.line, x, x + size); ctx.stroke(); }
+  };
+
+  let visible = false, last = 0, frame = 0;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const tick = (now) => {
+    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    for (const p of pulses) { p.at += p.speed * dt; if (p.at > 1) { p.at = 0; p.line = Math.floor(rand() * N); } }
+    paint();
+    frame = visible && !calm.matches ? requestAnimationFrame(tick) : 0;
+  };
+  const seen = new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    if (visible && !frame && !calm.matches) { last = performance.now(); frame = requestAnimationFrame(tick); }
+  });
+  const resize = new ResizeObserver(layout);
+  resize.observe(canvas); seen.observe(canvas);
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', layout);
+}
+</script>
+
+<script src="https://www.gstatic.com/firebasejs/8.0.0/firebase-app.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/8.0.0/firebase-firestore.js" defer></script>
+<script type="module">
+import firebaseConfig from './firebaseConfig.js';
+
+const form = document.getElementById('contactForm');
+const status = document.getElementById('formMessage');
+const button = form.querySelector('button');
+
+form.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  button.disabled = true;
+  status.className = '';
+  status.textContent = 'Sending…';
+  try {
+    if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+    await firebase.firestore().collection('messages').add({
+      name: form.elements.name.value,
+      email: form.elements.email.value,
+      message: form.elements.message.value,
+      timestamp: firebase.firestore.FieldValue.serverTimestamp()
+    });
+    form.reset();
+    status.textContent = 'Message sent. Thanks for reaching out!';
+  } catch (error) {
+    console.error('Error sending message:', error);
+    status.className = 'error';
+    status.textContent = 'That didn’t send. Please try again, or message me on LinkedIn.';
+  } finally {
+    button.disabled = false;
+  }
+});
+</script>
+</body>
 </html>
