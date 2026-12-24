@@ -148,7 +148,7 @@
 }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Geist, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Geist, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; container-type: inline-size; }
 h1, h2, h3, p, ul, ol { margin: 0; padding: 0; font-weight: 500; }
 p, li { font-weight: 400; }
 ul, ol { list-style: none; }
@@ -162,7 +162,7 @@ b { color: var(--ink); font-weight: 500; }
 
 /* Intro */
 .top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 28px; padding-top: 20px; }
-.top a { display: inline-grid; align-items: center; min-height: 44px; text-decoration: none; }
+.top a { flex: none; display: inline-grid; align-items: center; min-height: 44px; text-decoration: none; }
 .top nav { display: flex; gap: clamp(18px, 2.4vw, 32px); color: var(--soft); }
 .name { font-weight: 500; }
 .hero { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
@@ -193,8 +193,10 @@ h2 { font-size: clamp(46px, 8.4vw, 116px); font-weight: 500; line-height: .95; l
 .case h3 { font-size: clamp(32px, 4.3vw, 60px); line-height: 1.02; letter-spacing: -.045em; text-wrap: balance; }
 .case p { margin-top: 20px; color: #ffffffd9; }
 .case svg { display: block; width: 100%; height: auto; overflow: visible; }
-#context text { font-size: 18px; }
 svg text { font: 500 15px Geist, sans-serif; fill: currentColor; }
+#context text { font-size: 18px; }
+#agent text { font-size: 20px; }
+#engines text { font-size: 17px; }
 .case dl { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0; padding-top: clamp(22px, 2.6vw, 36px); border-top: 1px solid #ffffff4d; }
 .case dl.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .case dl div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
@@ -255,7 +257,7 @@ svg text { font: 500 15px Geist, sans-serif; fill: currentColor; }
 .creds .night p { color: #ffffffb8; }
 
 /* Contact, edge to edge */
-.contact { margin: clamp(88px, 12vw, 184px) calc(50% - 50vw) 0; padding: clamp(56px, 8vw, 120px) max(5vw, 20px, 50vw - 580px) 28px; background: var(--blue); color: #fff; }
+.contact { margin: clamp(88px, 12vw, 184px) calc(50% - 50cqw) 0; padding: clamp(56px, 8vw, 120px) max(5vw, 20px, 50cqw - 580px) 28px; background: var(--blue); color: #fff; }
 .contact .cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 44px clamp(40px, 7vw, 100px); }
 .contact h2 { margin: 0; }
 .contact .cols > div p { max-width: 26em; margin-top: 26px; font-size: 19px; }
@@ -274,14 +276,34 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
 .contact a { text-decoration-color: #ffffff99; }
 .contact a:hover { color: #ffd94d; }
 
+@media (max-width: 1100px) {
+  .three { grid-template-columns: minmax(0, 1fr); }
+  .three .panel { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: clamp(28px, 5vw, 56px); }
+  .three svg { grid-row: span 2; margin: 0; align-self: center; }
+  .three h3 { align-self: end; }
+}
+@media (max-width: 900px) {
+  .case, .open { grid-template-columns: minmax(0, 1fr); }
+  #compaction text, #access text, #context text { font-size: 21px; }
+  #engines text { font-size: 19px; }
+}
 @media (max-width: 760px) {
-  .case, .open, .ready, .lately, .jobs li, .layers li, .contact .cols { grid-template-columns: minmax(0, 1fr); }
+  .ready, .lately, .jobs li, .layers li, .contact .cols { grid-template-columns: minmax(0, 1fr); }
   .case dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cards, .three { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: minmax(0, 1fr); }
   .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #compaction text, #access text { font-size: 20px; }
   .creds li, .creds li:nth-child(n+4) { grid-column: 1 / -1; gap: 28px; }
   .stages span:nth-child(even) { display: none; }
+}
+@media (max-width: 700px) {
+  .three .panel { display: flex; }
+  .three svg { margin-bottom: 24px; align-self: auto; }
+  .three h3 { align-self: auto; }
+}
+@media (max-width: 420px) {
+  .top nav { width: 100%; justify-content: space-between; gap: 8px; font-size: 15px; }
+  .case dl { gap: 20px 14px; }
+  .case dd { font-size: clamp(28px, 9vw, 36px); }
 }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
@@ -540,16 +562,16 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     times(108, (i) => page((i % 9) * 29 + 1, 42 + Math.floor(i / 9) * 28, allowed(i))) +
     picked.map((i, k) => `<path d="${wave((i % 9) * 29 + 20, 53 + Math.floor(i / 9) * 28, 398, 98 + Math.floor(k / 4) * 34)}" fill="none" stroke="#8c9dff" opacity=".35"/>`).join('') +
     picked.map((_, k) => page(404 + (k % 4) * 29, 87 + Math.floor(k / 4) * 34, true)).join('') +
-    '<text x="0" y="18">All documents</text><text x="404" y="18">What you see</text>');
+    '<text x="0" y="18">All documents</text><text x="520" y="18" text-anchor="end">What you see</text>');
 
   put('engines',
     ['Spark', 'Trino', 'DuckDB', 'Athena', 'Redshift', 'Snowflake'].map((name, i) => {
       const y = 28 + i * 57;
       return times(5, (k) => `<path d="${wave(172, 98 + (i * 5 + k) * 5, 312, y - 6 + k * 3)}" fill="none" stroke="var(--accent)" opacity=".6"/>`) +
-        `<rect x="312" y="${y - 21}" width="126" height="42" rx="21" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/><text x="375" y="${y + 5}" text-anchor="middle" style="font-size:16px">${name}</text>`;
+        `<rect x="312" y="${y - 21}" width="126" height="42" rx="21" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/><text x="375" y="${y + 5}" text-anchor="middle">${name}</text>`;
     }).join('') +
     times(5, (i) => box(2, 92 + i * 32, 170, 27, `fill="var(--accent)" opacity="${1 - i * .15}"`)) +
-    '<text x="2" y="76" style="font-size:16px">Apache Iceberg tables</text>');
+    '<text x="2" y="76">Apache Iceberg tables</text>');
 
   {
     const sources = ['Data lake', 'Warehouse', 'Databases', 'Documents'], parts = ['Terms', 'Relationships', 'Permissions'];
@@ -591,9 +613,9 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     times(3, (i) => box(296, 20 + i * 60, 184, 40, 'fill="currentColor" opacity=".1"') + box(310, 35 + i * 60, 46, 10, 'fill="currentColor" opacity=".45"') + box(372, 35 + i * 60, 90 - i * 18, 10, 'fill="var(--accent)"')));
 
   put('agent',
-    [[70, 34, 'Textract'], [410, 34, 'NetSuite'], [78, 170, 'Step Functions'], [402, 170, 'Microsoft Graph']].map(([x, y, name]) =>
-      `<path d="M240 100L${x} ${y}" stroke="var(--accent)" stroke-width="1.5"/><rect x="${x - 70}" y="${y - 21}" width="140" height="42" rx="21" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/><text x="${x}" y="${y + 5}" text-anchor="middle">${name}</text>`).join('') +
-    '<circle cx="240" cy="100" r="38" fill="var(--accent)"/><text x="240" y="105" text-anchor="middle" style="fill:var(--bg)">Agent</text>');
+    [[88, 30, 'Textract'], [392, 30, 'NetSuite'], [88, 170, 'Step Functions'], [392, 170, 'Microsoft Graph']].map(([x, y, name]) =>
+      `<path d="M240 100L${x} ${y}" stroke="var(--accent)" stroke-width="1.5"/><rect x="${x - 87}" y="${y - 25}" width="174" height="50" rx="25" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/><text x="${x}" y="${y + 7}" text-anchor="middle">${name}</text>`).join('') +
+    '<circle cx="240" cy="100" r="42" fill="var(--accent)"/><text x="240" y="107" text-anchor="middle" style="fill:var(--bg)">Agent</text>');
 }
 </script>
 
