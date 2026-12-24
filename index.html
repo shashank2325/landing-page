@@ -203,6 +203,7 @@ svg text { font: 500 15px Geist, sans-serif; fill: currentColor; }
 .case dd { margin: 0; font-size: clamp(34px, 4.6vw, 66px); font-weight: 500; line-height: 1; letter-spacing: -.055em; }
 .case dt { margin-top: 8px; color: #ffffffd9; font-size: 16px; line-height: 1.35; }
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .cards .panel { display: flex; flex-direction: column; padding: clamp(24px, 2.8vw, 38px); }
 .cards svg { display: block; width: 100%; height: auto; margin-bottom: clamp(24px, 3vw, 40px); color: var(--ink); }
 .cards h3 { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1; letter-spacing: -.035em; }
@@ -248,6 +249,12 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
 .contact a { text-decoration-color: #ffffff99; }
 .contact a:hover { color: #ffd94d; }
 
+@media (max-width: 1100px) {
+  .three { grid-template-columns: minmax(0, 1fr); }
+  .three .panel { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: clamp(28px, 5vw, 56px); }
+  .three svg { grid-row: span 2; margin: 0; align-self: center; }
+  .three h3 { align-self: end; }
+}
 @media (max-width: 900px) {
   .case, .open { grid-template-columns: minmax(0, 1fr); }
   #compaction text, #access text, #context text { font-size: 21px; }
@@ -259,6 +266,11 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
   .cards { grid-template-columns: minmax(0, 1fr); }
   .creds li, .creds li:nth-child(n+4) { grid-column: 1 / -1; gap: 28px; }
   .stages span:nth-child(even) { display: none; }
+}
+@media (max-width: 700px) {
+  .three .panel { display: flex; }
+  .three svg { margin-bottom: 24px; align-self: auto; }
+  .three h3 { align-self: auto; }
 }
 @media (max-width: 420px) {
   .top nav { width: 100%; justify-content: space-between; gap: 8px; font-size: 15px; }
@@ -309,7 +321,7 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     <article class="panel case blue">
       <div>
         <h3>A serverless data lake for <span style="white-space:nowrap">public-sector</span> records</h3>
-        <p>I led the team that replaced a legacy BI system with a serverless data lake on Apache Iceberg. Regular compaction and S3 Bucket Keys keep storage, query and encryption costs down.</p>
+        <p>I led the team that replaced a legacy BI system with a serverless data lake on Apache Iceberg.</p>
       </div>
       <svg id="compaction" viewBox="0 0 520 380" role="img" aria-label="Many small files being compacted into a few large ones"></svg>
       <dl class="two">
@@ -348,6 +360,27 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
         <svg id="ads" viewBox="0 0 480 200" aria-hidden="true"></svg>
         <h3>Ad attribution pipeline</h3>
         <p>A serverless pipeline that uses Polars to process ad impression logs.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="efficiency">
+    <h2>Built to cost less</h2>
+    <div class="cards three">
+      <article class="panel">
+        <svg id="serverless" viewBox="0 0 480 200" role="img" aria-label="Usage rising and falling below the flat cost of an always-on server"></svg>
+        <h3>Serverless first</h3>
+        <p>No paying for idle servers.</p>
+      </article>
+      <article class="panel">
+        <svg id="merge" viewBox="0 0 480 200" aria-hidden="true"></svg>
+        <h3>Fewer, larger files</h3>
+        <p>Compaction keeps storage lean and queries fast.</p>
+      </article>
+      <article class="panel">
+        <svg id="keys" viewBox="0 0 480 200" role="img" aria-label="Many objects sharing one bucket key, which makes a single call to KMS"></svg>
+        <h3>Fewer KMS calls</h3>
+        <p>S3 Bucket Keys cut encryption costs.</p>
       </article>
     </div>
   </section>
@@ -469,6 +502,18 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
       parts.map((name, i) => pill(92 + i * 168, 206, 152, 44, name, 'fill="var(--bg)"')).join('') +
       sources.map((name, i) => `<rect x="${4 + i * 130}" y="318" width="122" height="56" rx="10" fill="var(--bg)"/><text x="${65 + i * 130}" y="352" text-anchor="middle">${name}</text>`).join(''));
   }
+
+  put('serverless',
+    '<path d="M0 186C40 186 50 120 90 120S140 172 180 172 232 44 280 44 336 160 376 160 430 104 480 96V200H0z" fill="var(--accent)"/><path d="M0 24H480" stroke="currentColor" stroke-width="2" stroke-dasharray="7 7"/>' +
+    '<text x="0" y="52" style="font-size:20px">Always-on server</text><text x="20" y="104" style="font-size:20px">What you use</text>');
+
+  put('merge',
+    times(60, (i) => { const n = 7 + (i * 7) % 10; return box((i % 10) * 22 + (18 - n) / 2, 8 + Math.floor(i / 10) * 33 + (18 - n) / 2, n, n, 'fill="currentColor" opacity=".45"'); }) +
+    times(3, (i) => `<path d="${wave(226, 34 + i * 66, 318, 34 + i * 66)}" stroke="var(--accent)" stroke-width="2"/>` + box(322, 6 + i * 66, 158, 56, 'fill="var(--accent)"')));
+
+  put('keys',
+    times(12, (i) => box((i % 2) * 40, 4 + Math.floor(i / 2) * 33, 28, 26, 'fill="currentColor" opacity=".4"') + `<path d="${wave((i % 2) * 40 + 30, 17 + Math.floor(i / 2) * 33, 206, 100)}" fill="none" stroke="currentColor" opacity=".35"/>`) +
+    '<rect x="196" y="72" width="130" height="56" rx="28" fill="var(--accent)"/><text x="261" y="107" text-anchor="middle" style="font-size:20px;fill:var(--bg)">Bucket key</text><path d="M328 100H396" stroke="var(--accent)" stroke-width="3"/><rect x="398" y="68" width="82" height="64" rx="10" fill="currentColor"/><text x="439" y="107" text-anchor="middle" style="font-size:20px;fill:var(--bg)">KMS</text>');
 
   put('ads',
     times(150, (i) => `<circle cx="${8 + (Math.abs(Math.sin(i * 12.9898) * 43758.5) % 1) * 236}" cy="${10 + (Math.abs(Math.sin(i * 78.233) * 12543.1) % 1) * 180}" r="2.6" fill="currentColor" opacity="${i % 6 ? .28 : 1}"/>`) +
