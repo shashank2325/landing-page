@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Shashank Muthuraj | Senior Cloud &amp; Data Engineer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Shashank Muthuraj is a Senior Cloud Engineer at Breakaway Cloud near Washington, DC, building data lakes and ETL pipelines with AWS, Apache Iceberg and Spark.">
+<meta name="description" content="Shashank Muthuraj is a Senior Cloud Engineer at Breakaway Cloud building data infrastructure for agentic AI: Apache Iceberg data lakes, context layers and RAG.">
 <meta name="author" content="Shashank Muthuraj">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -17,15 +17,15 @@
 <meta property="profile:last_name" content="Muthuraj">
 <meta property="og:url" content="https://shashankmuthuraj.com/">
 <meta property="og:title" content="Shashank Muthuraj | Senior Cloud &amp; Data Engineer">
-<meta property="og:description" content="Senior Cloud Engineer building ETL pipelines and data lakes with AWS, Apache Iceberg, Spark and Kafka.">
+<meta property="og:description" content="Senior Cloud Engineer building data infrastructure for agentic AI: Apache Iceberg data lakes, context layers and RAG.">
 <meta property="og:image" content="https://shashankmuthuraj.com/images/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Shashank Muthuraj, data infrastructure">
+<meta property="og:image:alt" content="Shashank Muthuraj, data infrastructure for agentic AI">
 <meta property="og:site_name" content="Shashank Muthuraj">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Shashank Muthuraj | Senior Cloud &amp; Data Engineer">
-<meta name="twitter:description" content="Senior Cloud Engineer building ETL pipelines and data lakes with AWS, Apache Iceberg, Spark and Kafka.">
+<meta name="twitter:description" content="Senior Cloud Engineer building data infrastructure for agentic AI: Apache Iceberg data lakes, context layers and RAG.">
 <meta name="twitter:image" content="https://shashankmuthuraj.com/images/og.jpg">
 
 <script type="application/ld+json">
@@ -59,7 +59,7 @@
       "familyName": "Muthuraj",
       "url": "https://shashankmuthuraj.com/",
       "jobTitle": "Senior Cloud Engineer",
-      "description": "Senior Cloud Engineer who builds data lakes, ETL pipelines and RAG ingestion with AWS and open-source tools.",
+      "description": "Senior Cloud Engineer who builds data infrastructure for agentic AI: data lakes, ETL pipelines, context layers and RAG ingestion.",
       "worksFor": {
         "@type": "Organization",
         "name": "Breakaway Cloud"
@@ -114,7 +114,11 @@
         "Apache Kafka",
         "Amazon Web Services",
         "Terraform",
-        "Retrieval-Augmented Generation"
+        "Retrieval-Augmented Generation",
+        "Agentic AI",
+        "Knowledge Graphs",
+        "Context Layers for AI Agents",
+        "DuckDB"
       ],
       "sameAs": [
         "https://www.linkedin.com/in/shashank-muthuraj/",
@@ -183,10 +187,13 @@ h2 { font-size: clamp(46px, 8.4vw, 116px); font-weight: 500; line-height: .95; l
 .blue { background: var(--blue); color: #fff; }
 .night { background: light-dark(#131316, #1d1d22); color: #fff; }
 .case { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center; }
+.tint { background: light-dark(#dde3ff, #20264d); }
+.case.tint p { color: light-dark(#3c3f55, #ccd2f5); }
 .case + .case, .case + .cards { margin-top: 16px; }
 .case h3 { font-size: clamp(32px, 4.3vw, 60px); line-height: 1.02; letter-spacing: -.045em; text-wrap: balance; }
 .case p { margin-top: 20px; color: #ffffffd9; }
 .case svg { display: block; width: 100%; height: auto; overflow: visible; }
+#context text { font-size: 18px; }
 svg text { font: 500 15px Geist, sans-serif; fill: currentColor; }
 .case dl { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0; padding-top: clamp(22px, 2.6vw, 36px); border-top: 1px solid #ffffff4d; }
 .case dl.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -194,6 +201,7 @@ svg text { font: 500 15px Geist, sans-serif; fill: currentColor; }
 .case dd { margin: 0; font-size: clamp(34px, 4.6vw, 66px); font-weight: 500; line-height: 1; letter-spacing: -.055em; }
 .case dt { margin-top: 8px; color: #ffffffd9; font-size: 16px; line-height: 1.35; }
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .cards .panel { display: flex; flex-direction: column; padding: clamp(24px, 2.8vw, 38px); }
 .cards svg { display: block; width: 100%; height: auto; margin-bottom: clamp(24px, 3vw, 40px); color: var(--ink); }
 .cards h3 { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1; letter-spacing: -.035em; }
@@ -269,7 +277,7 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
 @media (max-width: 760px) {
   .case, .open, .ready, .lately, .jobs li, .layers li, .contact .cols { grid-template-columns: minmax(0, 1fr); }
   .case dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cards { grid-template-columns: minmax(0, 1fr); }
+  .cards, .three { grid-template-columns: minmax(0, 1fr); }
   .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #compaction text, #access text { font-size: 20px; }
   .creds li, .creds li:nth-child(n+4) { grid-column: 1 / -1; gap: 28px; }
@@ -303,13 +311,13 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     </nav>
   </header>
   <div class="wrap">
-    <h1>I build the data infrastructure that analytics and AI run on.</h1>
-    <p class="now">I’m Shashank Muthuraj, a Senior Cloud Engineer at Breakaway Cloud, near Washington, DC. I work with AWS and open-source tools like Apache Iceberg, Spark and Kafka.</p>
+    <h1>I build the data infrastructure that agentic AI runs on.</h1>
+    <p class="now">I’m Shashank Muthuraj, a Senior Cloud Engineer at Breakaway Cloud, near Washington, DC. I work across the whole path: efficient data lakes on Apache Iceberg, the context layer on top, and the agents that use it.</p>
   </div>
-  <div class="flow" role="img" aria-label="Diagram of a data lake pipeline: changes are captured from source tables, land in raw storage, are transformed, and are written to Apache Iceberg tables for query engines to read">
+  <div class="flow" role="img" aria-label="Diagram of a data lake pipeline: changes are captured from source tables, land in raw storage, are transformed, and are written to Apache Iceberg tables for analytics and AI agents to use">
     <div class="plot"><canvas id="flow"></canvas></div>
     <div class="wrap stages" aria-hidden="true">
-      <span>Sources</span><span>Capture</span><span>Raw storage</span><span>Transform</span><span>Apache Iceberg</span><span>Query engines</span>
+      <span>Sources</span><span>Capture</span><span>Raw storage</span><span>Transform</span><span>Apache Iceberg</span><span>AI agents</span>
     </div>
   </div>
 </div>
@@ -333,6 +341,15 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
       </dl>
     </article>
 
+    <article class="panel case tint">
+      <div>
+        <h3>An agentic layer across every database</h3>
+        <p>Company data lives in many places, and an agent that sees only table schemas has to guess what it means. My approach is to put a shared context layer between the agents and the data.</p>
+        <p>It defines the business terms, maps how the tables connect and respects each person’s permissions. Agents can then ask one question across every source and get an answer people can trust.</p>
+      </div>
+      <svg id="context" viewBox="0 0 520 380" role="img" aria-label="AI agents on top of a context layer of business terms, relationships and permissions, which connects to a data lake, a warehouse, databases and documents"></svg>
+    </article>
+
     <article class="panel case night">
       <div>
         <h3>Ingestion for an enterprise RAG platform</h3>
@@ -341,12 +358,17 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
       </div>
       <svg id="access" viewBox="0 0 520 380" role="img" aria-label="A large set of documents filtered down to the ones a person has permission to see"></svg>
       <dl class="two">
-        <div><dt>files</dt><dd>1.5M+</dd></div>
-        <div><dt>of data ingested</dt><dd>1+ TB</dd></div>
+        <div><dt>files</dt><dd>2M+</dd></div>
+        <div><dt>of data ingested</dt><dd>2 TB</dd></div>
       </dl>
     </article>
 
     <div class="cards">
+      <article class="panel">
+        <svg id="agent" viewBox="0 0 480 200" aria-hidden="true"></svg>
+        <h3>Procurement agent</h3>
+        <p>One of many agents my team has built. It runs on Bedrock AgentCore and uses Step Functions, Textract, Microsoft Graph and a read-only NetSuite MCP server.</p>
+      </article>
       <article class="panel">
         <svg id="ads" viewBox="0 0 480 200" aria-hidden="true"></svg>
         <h3>Ad attribution pipeline</h3>
@@ -362,10 +384,26 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
         <h3>Document processing</h3>
         <p>OCR pipelines on AWS Textract for a financial services firm.</p>
       </article>
+    </div>
+  </section>
+
+  <section id="efficiency">
+    <h2>Built to cost less</h2>
+    <div class="cards three">
       <article class="panel">
-        <svg id="agent" viewBox="0 0 480 200" aria-hidden="true"></svg>
-        <h3>Procurement agent</h3>
-        <p>An agent on Bedrock AgentCore that uses Step Functions, Textract, Microsoft Graph and a read-only NetSuite MCP server.</p>
+        <svg id="serverless" viewBox="0 0 480 200" role="img" aria-label="Usage rising and falling below the flat cost of an always-on server"></svg>
+        <h3>Serverless first</h3>
+        <p>I go serverless wherever it fits, so nobody pays for servers that sit idle.</p>
+      </article>
+      <article class="panel">
+        <svg id="merge" viewBox="0 0 480 200" aria-hidden="true"></svg>
+        <h3>Fewer, larger files</h3>
+        <p>Before S3 Tables, I ran Iceberg compaction myself to keep storage lean and queries fast.</p>
+      </article>
+      <article class="panel">
+        <svg id="keys" viewBox="0 0 480 200" role="img" aria-label="Many objects sharing one bucket key, which makes a single call to KMS"></svg>
+        <h3>Fewer KMS calls</h3>
+        <p>I used S3 Bucket Keys so that encrypted data doesn’t need a KMS request for every object.</p>
       </article>
     </div>
   </section>
@@ -385,11 +423,11 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
       <li><h3>Apache Kafka</h3><p>Messaging between the services behind SAP Joule.</p></li>
       <li><h3>Polars</h3><p>Impression log processing for ad attribution.</p></li>
       <li><h3>Kubernetes</h3><p>Automated releases at SAP, cutting release cycles by 40%.</p></li>
-      <li><h3>LangGraph</h3><p>A chatbot with memory and live search, built in under 30 minutes.</p></li>
+      <li><h3>DuckDB</h3><p>Fast local queries and data previews in my agent prototypes.</p></li>
     </ul>
     <div class="ready">
       <h3>Ready when you are</h3>
-      <p>I’ve also learned <b>Apache Airflow</b>, <b>Apache Hudi</b>, <b>dbt</b> and <b>DuckDB</b>. I haven’t needed them on a client project yet, but I’m ready to use them when the work calls for it.</p>
+      <p>I’ve also learned <b>Apache Airflow</b>, <b>Apache Hudi</b> and <b>dbt</b>, and I’m exploring <b>Databricks</b> and <b>Delta Lake</b>. I haven’t needed them on a client project yet, but I’m ready to use them when the work calls for it.</p>
     </div>
   </section>
 
@@ -436,7 +474,7 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     <p class="note">Open tools and languages come first. Managed services and vendor tools are in grey.</p>
     <ul class="layers">
       <li><h3>AI</h3><p>LangGraph, Strands Agents, MCP, PyTorch, <span>Bedrock, AgentCore</span></p></li>
-      <li><h3>Query and govern</h3><p><span>Athena, Redshift Serverless, Lake Formation, Snowflake</span></p></li>
+      <li><h3>Query and govern</h3><p>DuckDB, <span>Athena, Redshift Serverless, Lake Formation, Snowflake</span></p></li>
       <li class="store"><h3>Store</h3><p>Apache Iceberg, PostgreSQL, <span>S3, DynamoDB</span></p></li>
       <li><h3>Process</h3><p>Apache Spark, Polars, <span>Glue, Step Functions, Lambda</span></p></li>
       <li><h3>Ingest</h3><p>Apache Kafka, <span>AWS DMS</span></p></li>
@@ -512,6 +550,31 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     }).join('') +
     times(5, (i) => box(2, 92 + i * 32, 170, 27, `fill="var(--accent)" opacity="${1 - i * .15}"`)) +
     '<text x="2" y="76" style="font-size:16px">Apache Iceberg tables</text>');
+
+  {
+    const sources = ['Data lake', 'Warehouse', 'Databases', 'Documents'], parts = ['Terms', 'Relationships', 'Permissions'];
+    const pill = (x, y, w, h, name, style, textStyle = '') => `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="${h / 2}" ${style}/><text x="${x}" y="${y + 6}" text-anchor="middle" style="${textStyle}">${name}</text>`;
+    const drop = (x1, y1, x2, y2) => `M${x1} ${y1}C${x1} ${(y1 + y2) / 2} ${x2} ${(y1 + y2) / 2} ${x2} ${y2}`;
+    put('context',
+      times(3, (i) => `<path d="${drop(260 + (i - 1) * 24, 58, 92 + i * 168, 132)}" fill="none" stroke="var(--accent)" stroke-width="2"/>`) +
+      times(4, (i) => times(5, (k) => `<path d="${drop(65 + i * 130 + (k - 2) * 9, 246, 65 + i * 130 + (k - 2) * 18, 318)}" fill="none" stroke="var(--accent)" opacity=".6"/>`)) +
+      pill(260, 32, 190, 56, 'AI agents', 'fill="currentColor"', 'fill:var(--bg)') +
+      '<rect x="0" y="132" width="520" height="114" rx="20" fill="var(--accent)"/><text x="260" y="164" text-anchor="middle" style="fill:var(--bg)">Context layer</text>' +
+      parts.map((name, i) => pill(92 + i * 168, 206, 152, 44, name, 'fill="var(--bg)"')).join('') +
+      sources.map((name, i) => `<rect x="${4 + i * 130}" y="318" width="122" height="56" rx="10" fill="var(--bg)"/><text x="${65 + i * 130}" y="352" text-anchor="middle">${name}</text>`).join(''));
+  }
+
+  put('serverless',
+    '<path d="M0 186C40 186 50 120 90 120S140 172 180 172 232 44 280 44 336 160 376 160 430 104 480 96V200H0z" fill="var(--accent)"/><path d="M0 24H480" stroke="currentColor" stroke-width="2" stroke-dasharray="7 7"/>' +
+    '<text x="0" y="52" style="font-size:20px">Always-on server</text><text x="20" y="104" style="font-size:20px">What you use</text>');
+
+  put('merge',
+    times(60, (i) => { const n = 7 + (i * 7) % 10; return box((i % 10) * 22 + (18 - n) / 2, 8 + Math.floor(i / 10) * 33 + (18 - n) / 2, n, n, 'fill="currentColor" opacity=".45"'); }) +
+    times(3, (i) => `<path d="${wave(226, 34 + i * 66, 318, 34 + i * 66)}" stroke="var(--accent)" stroke-width="2"/>` + box(322, 6 + i * 66, 158, 56, 'fill="var(--accent)"')));
+
+  put('keys',
+    times(12, (i) => box((i % 2) * 40, 4 + Math.floor(i / 2) * 33, 28, 26, 'fill="currentColor" opacity=".4"') + `<path d="${wave((i % 2) * 40 + 30, 17 + Math.floor(i / 2) * 33, 206, 100)}" fill="none" stroke="currentColor" opacity=".35"/>`) +
+    '<rect x="196" y="72" width="130" height="56" rx="28" fill="var(--accent)"/><text x="261" y="107" text-anchor="middle" style="font-size:20px;fill:var(--bg)">Bucket key</text><path d="M328 100H396" stroke="var(--accent)" stroke-width="3"/><rect x="398" y="68" width="82" height="64" rx="10" fill="currentColor"/><text x="439" y="107" text-anchor="middle" style="font-size:20px;fill:var(--bg)">KMS</text>');
 
   put('ads',
     times(150, (i) => `<circle cx="${8 + (Math.abs(Math.sin(i * 12.9898) * 43758.5) % 1) * 236}" cy="${10 + (Math.abs(Math.sin(i * 78.233) * 12543.1) % 1) * 180}" r="2.6" fill="currentColor" opacity="${i % 6 ? .28 : 1}"/>`) +
