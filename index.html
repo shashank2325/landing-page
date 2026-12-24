@@ -203,20 +203,10 @@ svg text { font: 500 15px Geist, sans-serif; fill: currentColor; }
 .case dd { margin: 0; font-size: clamp(34px, 4.6vw, 66px); font-weight: 500; line-height: 1; letter-spacing: -.055em; }
 .case dt { margin-top: 8px; color: #ffffffd9; font-size: 16px; line-height: 1.35; }
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .cards .panel { display: flex; flex-direction: column; padding: clamp(24px, 2.8vw, 38px); }
 .cards svg { display: block; width: 100%; height: auto; margin-bottom: clamp(24px, 3vw, 40px); color: var(--ink); }
 .cards h3 { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1; letter-spacing: -.035em; }
 .cards p { margin-top: 10px; color: var(--soft); }
-
-.lately { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; margin-top: clamp(88px, 12vw, 184px); background: #ffd94d; color: #131316; }
-.lately h2 { margin: 0; font-size: clamp(38px, 5.4vw, 76px); line-height: .98; }
-.lately p { margin-top: 22px; font-size: 18px; }
-.race { display: grid; gap: 22px; }
-.race div { display: grid; gap: 8px; font-weight: 500; }
-.race i { display: block; height: clamp(44px, 5vw, 68px); border-radius: 12px; background: #131316; transform-origin: left; }
-.race div + div i { background: repeating-linear-gradient(90deg, #131316 0 10%, transparent 10% 12.5%); opacity: .38; }
-.race small { font-size: 14px; }
 
 .jobs li { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.5fr) minmax(0, .75fr); gap: 12px clamp(24px, 4vw, 64px); padding-block: clamp(28px, 3.6vw, 48px); border-top: 1px solid var(--line); }
 .jobs h3 { font-size: clamp(32px, 4vw, 56px); line-height: 1; letter-spacing: -.045em; }
@@ -226,28 +216,10 @@ svg text { font: 500 15px Geist, sans-serif; fill: currentColor; }
 .jobs .fig { font-size: 15px; color: var(--soft); line-height: 1.35; }
 .jobs .fig b { display: block; margin-bottom: 6px; color: var(--accent); font-size: clamp(32px, 4vw, 56px); line-height: 1; letter-spacing: -.045em; }
 
-.layers li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 4fr); gap: 6px 32px; align-items: baseline; padding: clamp(18px, 2vw, 28px) clamp(20px, 3vw, 40px); background: var(--panel); }
-.layers li + li { margin-top: 4px; }
-.layers li:first-child { border-radius: 28px 28px 6px 6px; }
-.layers li:last-child { border-radius: 6px 6px 28px 28px; }
-.layers .store { background: var(--blue); color: #fff; }
-.layers h3 { font-size: 17px; }
-.layers p { font-size: clamp(21px, 2.5vw, 34px); font-weight: 500; line-height: 1.25; letter-spacing: -.035em; }
-
-.layers span { color: var(--soft); }
-.layers .store span { color: #ffffffc4; }
-.note { margin: calc(clamp(32px, 5vw, 72px) * -.55) 0 clamp(26px, 3vw, 40px); color: var(--soft); font-size: 18px; }
-
 .open { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center; }
 .open h3 { font-size: clamp(32px, 4.3vw, 60px); line-height: 1.02; letter-spacing: -.045em; }
 .open p { margin-top: 20px; color: var(--soft); font-size: 18px; }
 .open svg { display: block; width: 100%; height: auto; }
-.proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(32px, 4vw, 56px) clamp(24px, 4vw, 56px); margin-top: clamp(36px, 4.5vw, 64px); }
-.proof h3 { font-size: clamp(24px, 2.6vw, 36px); line-height: 1.08; letter-spacing: -.04em; }
-.proof p { margin-top: 8px; color: var(--soft); }
-.ready { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px clamp(24px, 4vw, 56px); margin-top: clamp(36px, 4.5vw, 64px); padding-top: clamp(28px, 3vw, 40px); border-top: 1px solid var(--line); }
-.ready h3 { font-size: 19px; }
-.ready p { max-width: 32em; color: var(--soft); font-size: clamp(20px, 2vw, 27px); line-height: 1.38; letter-spacing: -.02em; text-wrap: pretty; }
 
 .creds { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
 .creds li { grid-column: span 2; display: flex; flex-direction: column; justify-content: space-between; gap: 56px; padding: clamp(22px, 2.4vw, 32px); }
@@ -276,29 +248,17 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
 .contact a { text-decoration-color: #ffffff99; }
 .contact a:hover { color: #ffd94d; }
 
-@media (max-width: 1100px) {
-  .three { grid-template-columns: minmax(0, 1fr); }
-  .three .panel { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: clamp(28px, 5vw, 56px); }
-  .three svg { grid-row: span 2; margin: 0; align-self: center; }
-  .three h3 { align-self: end; }
-}
 @media (max-width: 900px) {
   .case, .open { grid-template-columns: minmax(0, 1fr); }
   #compaction text, #access text, #context text { font-size: 21px; }
   #engines text { font-size: 19px; }
 }
 @media (max-width: 760px) {
-  .ready, .lately, .jobs li, .layers li, .contact .cols { grid-template-columns: minmax(0, 1fr); }
+  .jobs li, .contact .cols { grid-template-columns: minmax(0, 1fr); }
   .case dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards { grid-template-columns: minmax(0, 1fr); }
-  .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .creds li, .creds li:nth-child(n+4) { grid-column: 1 / -1; gap: 28px; }
   .stages span:nth-child(even) { display: none; }
-}
-@media (max-width: 700px) {
-  .three .panel { display: flex; }
-  .three svg { margin-bottom: 24px; align-self: auto; }
-  .three h3 { align-self: auto; }
 }
 @media (max-width: 420px) {
   .top nav { width: 100%; justify-content: space-between; gap: 8px; font-size: 15px; }
@@ -308,9 +268,7 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .panel { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 50%; }
-    .race i { animation: run linear both; animation-timeline: view(); animation-range: entry 30% cover 42%; }
     @keyframes rise { from { transform: translateY(48px); } }
-    @keyframes run { from { transform: scaleX(.12); } }
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -351,14 +309,11 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     <article class="panel case blue">
       <div>
         <h3>A serverless data lake for <span style="white-space:nowrap">public-sector</span> records</h3>
-        <p>I led the team that designed and ran a change data capture (CDC) pipeline to replace a legacy SQL Server BI stack. DMS streamed changes into S3, Step Functions and Lambda processed them, and Athena wrote them to Apache Iceberg.</p>
-        <p>I owned the Iceberg table lifecycle: schema evolution, partitioning and the compaction schedule that kept storage and KMS costs down. On top was a Redshift Serverless layer governed by Lake Formation, with the infrastructure provisioned in Terraform.</p>
+        <p>I led the team that replaced a legacy BI system with a serverless data lake on Apache Iceberg. Regular compaction and S3 Bucket Keys keep storage, query and encryption costs down.</p>
       </div>
       <svg id="compaction" viewBox="0 0 520 380" role="img" aria-label="Many small files being compacted into a few large ones"></svg>
-      <dl>
+      <dl class="two">
         <div><dt>records</dt><dd>~950M</dd></div>
-        <div><dt>tables</dt><dd>420</dd></div>
-        <div><dt>batch jobs a day</dt><dd>50K+</dd></div>
         <div><dt>pipeline success rate</dt><dd>99.93%</dd></div>
       </dl>
     </article>
@@ -366,8 +321,7 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     <article class="panel case tint">
       <div>
         <h3>An agentic layer across every database</h3>
-        <p>Company data lives in many places, and an agent that sees only table schemas has to guess what it means. My approach is to put a shared context layer between the agents and the data.</p>
-        <p>It defines the business terms, maps how the tables connect and respects each person’s permissions. Agents can then ask one question across every source and get an answer people can trust.</p>
+        <p>An agent that sees only table schemas has to guess what the data means. My approach adds a shared context layer that defines business terms, connects the sources and respects each person’s permissions.</p>
       </div>
       <svg id="context" viewBox="0 0 520 380" role="img" aria-label="AI agents on top of a context layer of business terms, relationships and permissions, which connects to a data lake, a warehouse, databases and documents"></svg>
     </article>
@@ -375,8 +329,7 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     <article class="panel case night">
       <div>
         <h3>Ingestion for an enterprise RAG platform</h3>
-        <p>For a Fortune 500 pharmaceutical company, I led the pipeline that brings files from several electronic lab notebook systems into a Bedrock knowledge base. It loads new files incrementally and never changes the source data.</p>
-        <p>Every document carries metadata that traces it back to its source. Permissions are checked at query time, so people get answers only from documents they’re allowed to see.</p>
+        <p>For a large healthcare company, I led the pipeline that loads research documents into an AI search platform. People get answers only from documents they’re allowed to see.</p>
       </div>
       <svg id="access" viewBox="0 0 520 380" role="img" aria-label="A large set of documents filtered down to the ones a person has permission to see"></svg>
       <dl class="two">
@@ -389,43 +342,12 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
       <article class="panel">
         <svg id="agent" viewBox="0 0 480 200" aria-hidden="true"></svg>
         <h3>Procurement agent</h3>
-        <p>One of many agents my team has built. It runs on Bedrock AgentCore and uses Step Functions, Textract, Microsoft Graph and a read-only NetSuite MCP server.</p>
+        <p>One of many agents my team has built. It runs on Amazon Bedrock AgentCore and connects to the tools a purchasing team already uses.</p>
       </article>
       <article class="panel">
         <svg id="ads" viewBox="0 0 480 200" aria-hidden="true"></svg>
         <h3>Ad attribution pipeline</h3>
-        <p>Processes impression logs from The Trade Desk with Polars and Step Functions.</p>
-      </article>
-      <article class="panel">
-        <svg id="tables" viewBox="0 0 480 200" aria-hidden="true"></svg>
-        <h3>SQL Server to Redshift</h3>
-        <p>Moved stored procedures to late-binding views on Redshift Serverless and reconciled row counts between source and target.</p>
-      </article>
-      <article class="panel">
-        <svg id="ocr" viewBox="0 0 480 200" aria-hidden="true"></svg>
-        <h3>Document processing</h3>
-        <p>OCR pipelines on AWS Textract for a financial services firm.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="efficiency">
-    <h2>Built to cost less</h2>
-    <div class="cards three">
-      <article class="panel">
-        <svg id="serverless" viewBox="0 0 480 200" role="img" aria-label="Usage rising and falling below the flat cost of an always-on server"></svg>
-        <h3>Serverless first</h3>
-        <p>I go serverless wherever it fits, so nobody pays for servers that sit idle.</p>
-      </article>
-      <article class="panel">
-        <svg id="merge" viewBox="0 0 480 200" aria-hidden="true"></svg>
-        <h3>Fewer, larger files</h3>
-        <p>Before S3 Tables, I ran Iceberg compaction myself to keep storage lean and queries fast.</p>
-      </article>
-      <article class="panel">
-        <svg id="keys" viewBox="0 0 480 200" role="img" aria-label="Many objects sharing one bucket key, which makes a single call to KMS"></svg>
-        <h3>Fewer KMS calls</h3>
-        <p>I used S3 Bucket Keys so that encrypted data doesn’t need a KMS request for every object.</p>
+        <p>A serverless pipeline that uses Polars to process ad impression logs.</p>
       </article>
     </div>
   </section>
@@ -435,74 +357,36 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
     <div class="panel open">
       <div>
         <h3>Same tables, any engine</h3>
-        <p>AWS is where I do most of my work, but the data shouldn’t be locked into it. That’s why I like Apache Iceberg: the tables sit in ordinary object storage, and Spark, Trino, DuckDB or Snowflake can all read them.</p>
+        <p>Most of my work runs on AWS, but open formats like Apache Iceberg keep the data free to work with any engine.</p>
       </div>
       <svg id="engines" viewBox="0 0 440 340" role="img" aria-label="One set of Apache Iceberg tables being read by Spark, Trino, DuckDB, Athena, Redshift and Snowflake"></svg>
     </div>
-    <ul class="proof">
-      <li><h3>Apache Iceberg</h3><p>The table format behind a data lake of about 950 million records.</p></li>
-      <li><h3>Apache Spark</h3><p>A distributed PySpark pipeline for 500,000+ patient records.</p></li>
-      <li><h3>Apache Kafka</h3><p>Messaging between the services behind SAP Joule.</p></li>
-      <li><h3>Polars</h3><p>Impression log processing for ad attribution.</p></li>
-      <li><h3>Kubernetes</h3><p>Automated releases at SAP, cutting release cycles by 40%.</p></li>
-      <li><h3>DuckDB</h3><p>Fast local queries and data previews in my agent prototypes.</p></li>
-    </ul>
-    <div class="ready">
-      <h3>Ready when you are</h3>
-      <p>I’ve also learned <b>Apache Airflow</b>, <b>Apache Hudi</b> and <b>dbt</b>, and I’m exploring <b>Databricks</b> and <b>Delta Lake</b>. I haven’t needed them on a client project yet, but I’m ready to use them when the work calls for it.</p>
-    </div>
   </section>
-
-  <article class="panel lately">
-    <div>
-      <h2>Lately, I’m into DuckDB</h2>
-      <p>Amazon Athena now has a DuckDB engine in preview. It races a single node against a distributed run and bills you only for the winner. The single node wins more often than you’d expect, which says a lot about how much hardware we throw at problems that don’t need it.</p>
-    </div>
-    <div class="race">
-      <div>Single node <i></i></div>
-      <div>Distributed <i style="width:68%"></i></div>
-      <small>An illustration, not a benchmark.</small>
-    </div>
-  </article>
 
   <section id="experience">
     <h2>Experience</h2>
     <ol class="jobs">
       <li>
         <div><h3>Breakaway Cloud</h3><p>Aug 2025 – now</p></div>
-        <div><strong>Senior Cloud Engineer</strong><p>Data lakes, pipelines and AI platforms for clients, from architecture and cost models through delivery and executive presentations. The company was formerly called Red Oak Strategic.</p></div>
+        <div><strong>Senior Cloud Engineer</strong><p>Data lakes, pipelines and AI platforms for clients. The company was formerly called Red Oak Strategic.</p></div>
         <p class="fig"><b>50K+</b>batch jobs a day</p>
       </li>
       <li>
         <div><h3>KanTime</h3><p>May – Dec 2024</p></div>
-        <div><strong>Machine Learning Engineer Intern</strong><p>Led a distributed PySpark pipeline for 500,000+ patient records and cut processing costs by 25%. Also fine-tuned ClinicalBERT for medical coding.</p></div>
+        <div><strong>Machine Learning Engineer Intern</strong><p>Led a distributed PySpark pipeline and cut processing costs by 25%.</p></div>
         <p class="fig"><b>30%</b>faster ingestion</p>
       </li>
       <li>
         <div><h3>SAP</h3><p>Jul 2022 – Jul 2023</p></div>
-        <div><strong>Software Engineer</strong><p>Led backend development for SAP Joule at 99.9% uptime and built the Kafka layer that carries messages between its services.</p></div>
+        <div><strong>Software Engineer</strong><p>Led backend development for SAP Joule and built its Kafka messaging layer.</p></div>
         <p class="fig"><b>1M+</b>requests a month</p>
       </li>
       <li>
         <div><h3>SAP</h3><p>Jan – Jun 2022</p></div>
-        <div><strong>Data Scientist Intern</strong><p>Built anomaly detection for system monitoring and the evaluation framework used to tune it.</p></div>
+        <div><strong>Data Scientist Intern</strong><p>Built anomaly detection for system monitoring.</p></div>
         <p class="fig"><b>15%</b>better monitoring accuracy</p>
       </li>
     </ol>
-  </section>
-
-  <section id="stack">
-    <h2>My stack</h2>
-    <p class="note">Open tools and languages come first. Managed services and vendor tools are in grey.</p>
-    <ul class="layers">
-      <li><h3>AI</h3><p>LangGraph, Strands Agents, MCP, PyTorch, <span>Bedrock, AgentCore</span></p></li>
-      <li><h3>Query and govern</h3><p>DuckDB, <span>Athena, Redshift Serverless, Lake Formation, Snowflake</span></p></li>
-      <li class="store"><h3>Store</h3><p>Apache Iceberg, PostgreSQL, <span>S3, DynamoDB</span></p></li>
-      <li><h3>Process</h3><p>Apache Spark, Polars, <span>Glue, Step Functions, Lambda</span></p></li>
-      <li><h3>Ingest</h3><p>Apache Kafka, <span>AWS DMS</span></p></li>
-      <li><h3>Run</h3><p>Kubernetes, Docker, Prometheus, <span>Terraform, GitHub Actions, AWS GovCloud</span></p></li>
-      <li><h3>Write</h3><p>Python, SQL, Java, Rust</p></li>
-    </ul>
   </section>
 
   <section id="credentials">
@@ -586,31 +470,9 @@ footer li a, footer span { display: inline-grid; align-items: center; min-height
       sources.map((name, i) => `<rect x="${4 + i * 130}" y="318" width="122" height="56" rx="10" fill="var(--bg)"/><text x="${65 + i * 130}" y="352" text-anchor="middle">${name}</text>`).join(''));
   }
 
-  put('serverless',
-    '<path d="M0 186C40 186 50 120 90 120S140 172 180 172 232 44 280 44 336 160 376 160 430 104 480 96V200H0z" fill="var(--accent)"/><path d="M0 24H480" stroke="currentColor" stroke-width="2" stroke-dasharray="7 7"/>' +
-    '<text x="0" y="52" style="font-size:20px">Always-on server</text><text x="20" y="104" style="font-size:20px">What you use</text>');
-
-  put('merge',
-    times(60, (i) => { const n = 7 + (i * 7) % 10; return box((i % 10) * 22 + (18 - n) / 2, 8 + Math.floor(i / 10) * 33 + (18 - n) / 2, n, n, 'fill="currentColor" opacity=".45"'); }) +
-    times(3, (i) => `<path d="${wave(226, 34 + i * 66, 318, 34 + i * 66)}" stroke="var(--accent)" stroke-width="2"/>` + box(322, 6 + i * 66, 158, 56, 'fill="var(--accent)"')));
-
-  put('keys',
-    times(12, (i) => box((i % 2) * 40, 4 + Math.floor(i / 2) * 33, 28, 26, 'fill="currentColor" opacity=".4"') + `<path d="${wave((i % 2) * 40 + 30, 17 + Math.floor(i / 2) * 33, 206, 100)}" fill="none" stroke="currentColor" opacity=".35"/>`) +
-    '<rect x="196" y="72" width="130" height="56" rx="28" fill="var(--accent)"/><text x="261" y="107" text-anchor="middle" style="font-size:20px;fill:var(--bg)">Bucket key</text><path d="M328 100H396" stroke="var(--accent)" stroke-width="3"/><rect x="398" y="68" width="82" height="64" rx="10" fill="currentColor"/><text x="439" y="107" text-anchor="middle" style="font-size:20px;fill:var(--bg)">KMS</text>');
-
   put('ads',
     times(150, (i) => `<circle cx="${8 + (Math.abs(Math.sin(i * 12.9898) * 43758.5) % 1) * 236}" cy="${10 + (Math.abs(Math.sin(i * 78.233) * 12543.1) % 1) * 180}" r="2.6" fill="currentColor" opacity="${i % 6 ? .28 : 1}"/>`) +
     [150, 108, 176, 64, 126].map((h, i) => box(300 + i * 37, 195 - h, 28, h, `fill="${i === 2 ? 'var(--accent)' : 'currentColor'}" ${i === 2 ? '' : 'opacity=".85"'}`)).join(''));
-
-  put('tables',
-    times(6, (i) => box(0, 8 + i * 32, 170, 24, `fill="currentColor" opacity="${i ? .16 : 1}"`) + box(310, 8 + i * 32, 170, 24, `fill="${i ? 'currentColor' : 'var(--accent)'}" opacity="${i ? .16 : 1}"`) +
-      `<path d="M178 ${20 + i * 32}H302" stroke="var(--accent)" stroke-width="1.5" ${i ? '' : 'opacity="0"'}/>` + (i ? `<circle cx="240" cy="${20 + i * 32}" r="5" fill="var(--accent)"/>` : '')));
-
-  put('ocr',
-    '<path d="M20 4h130l34 34v158H20z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M150 4v34h34" fill="none" stroke="currentColor" stroke-width="1.5"/>' +
-    [[40, 34, 80], [40, 66, 122], [40, 98, 96], [40, 130, 122], [40, 162, 60]].map(([x, y, w], i) => box(x, y, w, 12, 'fill="currentColor" opacity=".28"') +
-      (i % 2 ? '' : `<rect x="${x - 7}" y="${y - 7}" width="${w + 14}" height="26" rx="4" fill="none" stroke="var(--accent)" stroke-width="2"/><path d="${wave(x + w + 8, y + 6, 290, 40 + i * 30)}" fill="none" stroke="var(--accent)" stroke-width="1.5"/>`)).join('') +
-    times(3, (i) => box(296, 20 + i * 60, 184, 40, 'fill="currentColor" opacity=".1"') + box(310, 35 + i * 60, 46, 10, 'fill="currentColor" opacity=".45"') + box(372, 35 + i * 60, 90 - i * 18, 10, 'fill="var(--accent)"')));
 
   put('agent',
     [[88, 30, 'Textract'], [392, 30, 'NetSuite'], [88, 170, 'Step Functions'], [392, 170, 'Microsoft Graph']].map(([x, y, name]) =>
